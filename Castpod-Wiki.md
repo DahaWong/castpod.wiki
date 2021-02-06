@@ -1,4 +1,3 @@
-## Castpod Wiki
 欢迎来到 [Castpod](https://github.com/DahaWong/castpod) 的资料页面！你能在这里能找到关于 Castpod 的所有信息。
 
 ### 使用
