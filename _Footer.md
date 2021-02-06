@@ -1,1 +1,1 @@
-[支持本项目]()
+[支持本项目](https://github.com/DahaWong/castpod/wiki/Support)
