@@ -2,18 +2,18 @@
 
 ## 使用方法
 ### 个人
-1. [新手指南](https://github.com/dahawong/castpod/wiki/)
-2. [高级用法](https://github.com/dahawong/castpod/wiki/)
+1. [新手指南](新手指南)
+2. [高级用法](高级用法)
 ### 主播
-- [与群组绑定](https://github.com/dahawong/castpod/wiki/)
+- [与群组绑定](与群组绑定)
 ### 开发者
-- [部署文档](https://github.com/dahawong/castpod/wiki/)
+- [部署文档](部署文档)
 ## 参与本项目
 ### 热心用户
-- [完善文档](https://github.com/dahawong/castpod/wiki/)
+- [完善文档](完善文档)
 ### 开发者
-- [项目信息](https://github.com/dahawong/castpod/wiki/)
-- [提供技术支持](https://github.com/dahawong/castpod/wiki/)
+- [项目信息](项目信息)
+- [提供技术支持](提供技术支持)
 ## 联系与交流
 ### 问题与讨论
 - [Github 议题](https://github.com/dahawong/castpod/issues)
@@ -21,4 +21,4 @@
 - [Telegram 群组](https://t.me/castpodchat)
 ### 给作者写信
 - [Telegram](https://t.me/dahawong)
-- [邮件](hi@daha.me)
+- [邮件](mailto://hi@daha.me)
