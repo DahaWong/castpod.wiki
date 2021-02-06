@@ -24,7 +24,3 @@
 - [联系作者]()
 	- [Telegram]()
 	- [邮件]()
-
-### 支持
-- [Buy Me a Coffee]()
-- [成为 Sponser]()
