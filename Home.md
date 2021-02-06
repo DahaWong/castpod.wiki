@@ -16,9 +16,9 @@
 - [提供技术支持](https://github.com/dahawong/castpod/wiki/)
 ## 联系与交流
 ### 问题与讨论
-	- [Github 议题](https://github.com/dahawong/castpod/issues)
-	- [GitHub 论坛](https://github.com/dahawong/castpod/discussion)
-	- [Telegram 群组](https://t.me/castpodchat)
+- [Github 议题](https://github.com/dahawong/castpod/issues)
+- [GitHub 论坛](https://github.com/dahawong/castpod/discussion)
+- [Telegram 群组](https://t.me/castpodchat)
 ### 给作者写信
-	- [Telegram](https://t.me/dahawong)
-	- [邮件](hi@daha.me)
+- [Telegram](https://t.me/dahawong)
+- [邮件](hi@daha.me)
