@@ -1,4 +1,4 @@
-欢迎来到 [Castpod](https://github.com/DahaWong/castpod) 的资料库！你能在这里能找到关于 Castpod 的所有信息。
+欢迎来到 [Castpod](https://github.com/DahaWong/castpodbot) 的资料库！你能在这里能找到关于 Castpod 的所有信息。
 
 ## 使用方法
 ### 个人
